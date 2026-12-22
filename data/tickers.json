@@ -1,0 +1,24 @@
+{
+ "catatan": "Daftar yang dipantau Radar Peluang. Boleh diubah langsung di GitHub. Saham pakai akhiran .JK, forex pakai =X, emas GC=F, perak SI=F.",
+ "saham": {
+  "BBCA.JK": "Bank Central Asia", "BBRI.JK": "Bank Rakyat Indonesia", "BMRI.JK": "Bank Mandiri", "BBNI.JK": "Bank Negara Indonesia",
+  "BRIS.JK": "Bank Syariah Indonesia", "BBTN.JK": "Bank Tabungan Negara", "ARTO.JK": "Bank Jago", "TLKM.JK": "Telkom Indonesia",
+  "ISAT.JK": "Indosat", "EXCL.JK": "XL Axiata", "TOWR.JK": "Sarana Menara", "ASII.JK": "Astra International",
+  "UNTR.JK": "United Tractors", "ICBP.JK": "Indofood CBP", "INDF.JK": "Indofood", "UNVR.JK": "Unilever Indonesia",
+  "MYOR.JK": "Mayora", "CPIN.JK": "Charoen Pokphand", "JPFA.JK": "Japfa", "KLBF.JK": "Kalbe Farma",
+  "SIDO.JK": "Sido Muncul", "MIKA.JK": "Mitra Keluarga", "AMRT.JK": "Sumber Alfaria", "MAPI.JK": "Mitra Adiperkasa",
+  "ACES.JK": "Aspirasi Hidup", "ERAA.JK": "Erajaya", "GOTO.JK": "GoTo", "ADRO.JK": "Alamtri Resources",
+  "PTBA.JK": "Bukit Asam", "ITMG.JK": "Indo Tambangraya", "ANTM.JK": "Aneka Tambang", "INCO.JK": "Vale Indonesia",
+  "MDKA.JK": "Merdeka Copper", "MBMA.JK": "Merdeka Battery", "NCKL.JK": "Trimegah Bangun", "AMMN.JK": "Amman Mineral",
+  "PGAS.JK": "Perusahaan Gas Negara", "MEDC.JK": "Medco Energi", "AKRA.JK": "AKR Corporindo", "PGEO.JK": "Pertamina Geothermal",
+  "SMGR.JK": "Semen Indonesia", "INTP.JK": "Indocement", "CTRA.JK": "Ciputra", "BSDE.JK": "Bumi Serpong", "PWON.JK": "Pakuwon",
+  "INKP.JK": "Indah Kiat", "BREN.JK": "Barito Renewables"
+ },
+ "forex": {
+  "EURUSD=X": "EURUSD", "GBPUSD=X": "GBPUSD", "USDJPY=X": "USDJPY", "AUDUSD=X": "AUDUSD",
+  "USDCHF=X": "USDCHF", "USDCAD=X": "USDCAD", "NZDUSD=X": "NZDUSD"
+ },
+ "emas": {
+  "GC=F": "Emas (XAUUSD)", "SI=F": "Perak (XAGUSD)"
+ }
+}
